@@ -81,6 +81,14 @@ public final class Play {
 		}
 	}
 
+	/** Fabric's own game tests: a test that fails throws, and then there is no "done". */
+	public static Runnable untilDone(Runnable tests) {
+		return () -> {
+			tests.run();
+			say("done");
+		};
+	}
+
 	private static void playFor(Minecraft game, String picture, String what) {
 		var server = game.getSingleplayerServer();
 		// Only the game's own questions about the world. A question from a mod could be "Open our page in your browser?"

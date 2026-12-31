@@ -24,7 +24,8 @@ public final class OnlyWhenStarted implements IMixinConfigPlugin {
 
 	@Override
 	public boolean shouldApplyMixin(String target, String mixin) {
-		return STARTED;
+		// Without tests Fabric's class isn't there, and the log would begin with a warning that looks like a broken mod.
+		return STARTED && (!mixin.endsWith(".TestsDone") || "gametest".equals(System.getProperty("modsitter")));
 	}
 
 	@Override

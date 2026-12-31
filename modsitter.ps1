@@ -452,7 +452,7 @@ if (!$why) {
 		$last = $said | Where-Object { $_ -like 'ok: *' } | Select-Object -Last 1
 		$why += if ($last) { ". The last thing that worked: $($last.Substring(4))" } elseif ($kind -eq 'check') { ' before it reached the title screen' }
 	}
-	elseif ($kind -eq 'check' -and !$done) { $why = 'the game closed before the check was over' }
+	elseif ($kind -ne 'minecheck' -and !$done) { $why = "the game closed before the $(if ($kind -eq 'check') { 'check was' } else { 'tests were' }) over" }
 	elseif ($kind -eq 'minecheck') {
 		$file = "$folder\config\minecheck\run-result.json"
 		if (!(Test-Path $file)) { $why = 'Minecheck left no result' }

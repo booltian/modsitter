@@ -78,7 +78,8 @@ In PowerShell, in Modsitter's folder:
 
 **Your own tests**
 
-- **Fabric's client game tests:** add the `.jar` with your tests and the one of `fabric-client-gametest-api-v1`. They are played in place of the usual check
+- **Fabric's client game tests:** add the `.jar` with your tests and the one of `fabric-client-gametest-api-v1`. They are played in place of the usual check.
+  A game that closes before the last test is over counts as **FAILED**
 - **Minecheck:** add Minecheck's `.jar` and one `.lua` script. One expectation that doesn't come true is enough for **FAILED**
 
 **For scripts and AIs:** call `powershell -ExecutionPolicy Bypass -File modsitter.ps1 mymod.jar …`. It doesn't wait for a key at the end, as `Modsitter.bat` does. The
@@ -89,7 +90,7 @@ exit code is 0 for passed, 1 for failed, and 2 if it could not start.
 - **PASSED means:** the game started, and a world could be made, saved and opened again. It doesn't know what your mod should do. For that, look at the pictures or
   write a test
 - Only Fabric, only Minecraft 26.3, only Windows. Every Minecraft version opens its window a little differently, so other versions need their own Modsitter
-- It is version 0.1.0 and was made and tried on one PC, with Windows 11. If it doesn't work on yours, please [say so](https://github.com/booltian/modsitter/issues).
+- It is version 0.1.1 and was made and tried on one PC, with Windows 11. If it doesn't work on yours, please [say so](https://github.com/booltian/modsitter/issues).
   The `log.txt` helps, but your Windows user name can be in it
 - The game has no internet, and nobody is signed in. A mod that needs either won't work here
 - A path with a `&` in it doesn't work when you drag files. Windows itself cuts it off there

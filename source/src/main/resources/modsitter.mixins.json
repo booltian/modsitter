@@ -14,7 +14,8 @@
 		"PlayEveryTick",
 		"QuietClipboard",
 		"QuietMouse",
-		"QuietWindow"
+		"QuietWindow",
+		"TestsDone"
 	],
 	"injectors": {
 		"defaultRequire": 1
