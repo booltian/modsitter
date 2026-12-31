@@ -96,9 +96,11 @@ exit code is 0 for passed, 1 for failed, and 2 if it could not start.
 - Big mod packs work too. One with 171 mods took about a minute here, with `-Memory 5 -Ports`. Only the mods are played, not the pack's own settings
 - Forgot `modsitter.jar` in your mods folder? It does nothing unless Modsitter started the game
 
-**For mod makers who start a finished mod with Gradle:** does Java crash on Windows, with no message at all? That happened here in 20 of 38 starts with Fabric Loom's
-`ClientProductionRunTask`. With `-XX:StackShadowPages=32` it happened in 0 of 40. Minecraft's own launcher sets that, and Loom does it for its
-[normal runs](https://github.com/FabricMC/fabric-loom/pull/1624). Modsitter does it too.
+**For mod makers who start a finished mod with Gradle:** does Java crash on Windows, with no message at all? Fabric Loom's `ClientProductionRunTask` leaves out a
+Java switch, `-XX:StackShadowPages=32`. Minecraft's own launcher sets it, and so does Loom for its [normal runs](https://github.com/FabricMC/fabric-loom/pull/1624).
+We took that task's command line and started it directly, with our own test mods: 20 of 38 starts crashed without the switch, 0 of 40 with it. It
+[happens without any mods too](https://github.com/PrismLauncher/PrismLauncher/issues/6073). Modsitter sets the switch.
+The gap is [reported to Fabric](https://github.com/FabricMC/fabric-loom/issues/1705).
 
 ## 🙏 Others that play mods by themselves
 
