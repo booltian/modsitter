@@ -1,0 +1,22 @@
+{
+	"required": true,
+	"package": "modsitter.mixin",
+	"plugin": "modsitter.OnlyWhenStarted",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BackupAnswer",
+		"ConfirmAnswer",
+		"CreateWorld",
+		"HiddenWindow",
+		"NoBrowser",
+		"NoMessageBox",
+		"NoServerLookup",
+		"PlayEveryTick",
+		"QuietClipboard",
+		"QuietMouse",
+		"QuietWindow"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

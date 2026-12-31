@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "modsitter",
+	"version": "0.1.0",
+	"name": "Modsitter",
+	"description": "Keeps a test game hidden, silent and away from the mouse. Does nothing unless Modsitter.bat started the game.",
+	"authors": ["booltian"],
+	"license": "MIT",
+	"environment": "client",
+	"mixins": ["modsitter.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.3"
+	}
+}

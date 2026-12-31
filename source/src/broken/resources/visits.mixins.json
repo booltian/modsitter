@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "visits.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": ["CountVisits"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

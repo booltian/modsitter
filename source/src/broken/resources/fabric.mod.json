@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "visits",
+	"version": "1.0.0",
+	"name": "Visits (broken)",
+	"description": "A tiny mod to try Modsitter with.",
+	"license": "MIT",
+	"mixins": ["visits.mixins.json"],
+	"depends": {
+		"minecraft": "~26.3"
+	}
+}
