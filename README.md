@@ -117,7 +117,7 @@ Looked up on 31 December 2026. One of them may fit you better:
 Modsitter came out of making a mod with four creatures, Cozoa, whose worlds had to be played again and again beside other work.
 It was made with an AI, Claude.
 
-## Licence
+## License
 
 [MIT](LICENSE)
 
