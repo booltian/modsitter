@@ -1,6 +1,6 @@
 # Modsitter
 
-Modsitter plays your finished Fabric mod in the real game while you go on using your PC. You don't see a window, you don't hear a sound, and your mouse stays
+Modsitter plays your finished Fabric mod for Minecraft 26.3 in the real game while you go on using your PC. You don't see a window, you don't hear a sound, and your mouse stays
 yours. At the end it says **PASSED** or **FAILED**, and why.
 
 Drag your mod onto `Modsitter.bat`. That's all.
@@ -38,11 +38,12 @@ miss when you try a mod by hand.*
 
 ## ⚙️ What you need
 
-- Windows 10 or 11
+- Windows 11. Windows 10 may work too, but I haven't tried it
 - Minecraft Java **26.3 with [Fabric](https://fabricmc.net/use)**, from the Minecraft Launcher or [Prism Launcher](https://prismlauncher.org). Start it once up to
   the title screen, so that everything is downloaded
 
 Nothing else. Modsitter uses the Java that came with your Minecraft. If you have both launchers, it takes the Minecraft Launcher if everything is there, and Prism if not.
+I've used it with Prism. With the Minecraft Launcher I've only tried a copy of its folder so far.
 
 1. Get Modsitter with **Code → Download ZIP**
 2. Unpack the zip. It doesn't work from inside it. Choose a folder with a simple name, without `!` or `&`
@@ -99,7 +100,7 @@ exit code is 0 for passed, 1 for failed, and 2 if it could not start.
 
 **For mod makers who start a finished mod with Gradle:** does Java crash on Windows, with no message at all? Fabric Loom's `ClientProductionRunTask` leaves out a
 Java switch, `-XX:StackShadowPages=32`. Minecraft's own launcher sets it, and so does Loom for its [normal runs](https://github.com/FabricMC/fabric-loom/pull/1624).
-We took that task's command line and started it directly, with our own test mods: 20 of 38 starts crashed without the switch, 0 of 40 with it. It
+I took that task's command line and started it directly, with my own test mods: 20 of 38 starts crashed without the switch, 0 of 40 with it. It
 [happens without any mods too](https://github.com/PrismLauncher/PrismLauncher/issues/6073). Modsitter sets the switch.
 The gap is [reported to Fabric](https://github.com/FabricMC/fabric-loom/issues/1705).
 
@@ -119,6 +120,6 @@ It was made with an AI, Claude.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The Gradle wrapper in `source` comes from Gradle and is under the Apache License 2.0.
 
 *Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.*
